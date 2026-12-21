@@ -8,5 +8,7 @@ lines=[
 "I'm not old, I'm vintage. Vintage things are worth more.",
 "My back goes out more than I do, and it never calls first.",
 "I told the doctor I broke my arm in two places. He said stop going there.",
+"I still do my own stunts. Mostly falling asleep standing up.",
 ]
 print(random.choice(lines))
+# v2: extra line added after review
